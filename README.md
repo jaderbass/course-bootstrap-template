@@ -1,5 +1,9 @@
 # Bootstrap 5.3 – Responsive Webdesign mit Framework
 
+![HTML5](https://img.shields.io/badge/HTML5-5.2-orange?logo=html5)
+![CSS](https://img.shields.io/badge/StyleSheet-CSS-663399?logo=css&logoColor=dcbbfd)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3.x-7741ff?logo=bootstrap)
+
 Dieses Repository enthält Unterrichtsmaterialien, Codebeispiele und Übungen zum **CSS-Framework Bootstrap 5.3**.
 
 Die Beispiele vermitteln schrittweise, wie sich mit vorgefertigten CSS-Klassen und Komponenten responsive Webseiten effizient gestalten lassen.
